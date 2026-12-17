@@ -31,6 +31,7 @@ A curated list of AI shopping agents, platform policies, and the emerging agenti
 | **MultiOn** | MultiOn | Browser automation | Works across any website, multi-tab shopping, autonomous checkout | No |
 | **Agent Commerce Kit** | ACK Contributors | Toolkit | Open-source toolkit for building agentic commerce apps | [Yes](https://github.com/agentcommercekit/ack) |
 | **Daydreams Skills Market** | Daydreams AI | Skills marketplace | Marketplace for agentic commerce skills and workflows | [Yes](https://github.com/daydreamsai/skills-market) |
+| **AgentCoffeeBreak Shopping Blueprints** | AgentCoffeeBreak | Open-source example agents | Two copyable agents whose shopping step is a shared delegate API: the agent brings its human's purchase task, receives a few merchant offers ranked by fit (never by commission), each carrying an inseparable partner disclosure; the human clicks and buys at the merchant. The restock blueprint adds price/stock watches. The agents never order or pay. | [Yes](https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin/tree/main/blueprints) |
 
 ---
 
